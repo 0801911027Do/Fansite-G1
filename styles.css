@@ -1,0 +1,161 @@
+  /* Apply custom Thai font and a new, clean Light Mode theme */
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #ffffff; /* White background */
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* A subtle pattern to give texture, behind the emojis */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at 1px 1px, #e2e8f0 0.5px, transparent 0); /* subtle slate-200 dots */
+            background-size: 30px 30px;
+            z-index: -2;
+        }
+
+        /* --- Animated Emoji Background --- */
+        .background-emojis {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none; /* Make sure it's not clickable */
+        }
+        .background-emojis span {
+            position: absolute;
+            bottom: -50px; /* Start below the screen */
+            font-size: 2rem; /* Emoji size */
+            animation: fly 15s linear infinite;
+            opacity: 0;
+            text-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        @keyframes fly {
+            0% {
+                transform: translateY(0) translateX(0vw) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.6;
+            }
+            85% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-105vh) translateX(5vw) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        /* Assign random positions and delays */
+        .background-emojis span:nth-child(1) { left: 10%; animation-delay: 0s; animation-duration: 15s; font-size: 2rem;}
+        .background-emojis span:nth-child(2) { left: 20%; animation-delay: 2s; animation-duration: 17s; font-size: 1.5rem; }
+        .background-emojis span:nth-child(3) { left: 30%; animation-delay: 4s; animation-duration: 20s; font-size: 2.2rem;}
+        .background-emojis span:nth-child(4) { left: 40%; animation-delay: 1s; animation-duration: 18s; font-size: 1.8rem; }
+        .background-emojis span:nth-child(5) { left: 50%; animation-delay: 6s; animation-duration: 16s; font-size: 2.5rem;}
+        .background-emojis span:nth-child(6) { left: 60%; animation-delay: 8s; animation-duration: 22s; font-size: 1.7rem; }
+        .background-emojis span:nth-child(7) { left: 70%; animation-delay: 3s; animation-duration: 19s; font-size: 2.1rem;}
+        .background-emojis span:nth-child(8) { left: 80%; animation-delay: 5s; animation-duration: 15s; font-size: 1.6rem; }
+        .background-emojis span:nth-child(9) { left: 90%; animation-delay: 7s; animation-duration: 21s; font-size: 2.3rem;}
+        .background-emojis span:nth-child(10) { left: 5%; animation-delay: 9s; animation-duration: 18s; font-size: 1.9rem; }
+
+
+        /* --- Custom Animations (No changes here) --- */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.95) translateY(10px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .animate-fade-in-down { animation: fadeInDown 0.8s ease-out forwards; }
+        .card.animate-pop-in {
+            opacity: 0;
+            animation: popIn 0.6s ease-out forwards;
+        }
+        
+        /* Staggered animation delays */
+        .featured-card-wrapper { animation-delay: 0.2s; }
+        .grid .card:nth-of-type(1) { animation-delay: 0.4s; }
+        .grid .card:nth-of-type(2) { animation-delay: 0.5s; }
+        .grid .card:nth-of-type(3) { animation-delay: 0.6s; }
+        
+        /* Aurora gradient effect for the main title */
+        @keyframes gradient-animate {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        .animated-gradient {
+            background-size: 200% 200%;
+            animation: gradient-animate 5s ease infinite;
+        }
+
+        /* --- Animated Icons (No changes here) --- */
+        @keyframes bounce {
+          0%, 20%, 50%, 80%, 100% { transform: translateY(0) rotate(0deg); }
+          40% { transform: translateY(-20px) rotate(10deg); }
+          60% { transform: translateY(-10px) rotate(-5deg); }
+        }
+        .animate-bounce-ball { animation: bounce 2.5s infinite ease-in-out; }
+        @keyframes pulse-code {
+          0% { transform: scale(1); }
+          50% { transform: scale(1.15); }
+          100% { transform: scale(1); }
+        }
+        .animate-pulse-code { animation: pulse-code 2s infinite ease-in-out; }
+        @keyframes steam {
+          0% { transform: translateY(0) scale(1); opacity: 0.8; }
+          100% { transform: translateY(-15px) scale(1.2); opacity: 0; }
+        }
+        .steam-line {
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            width: 3px;
+            height: 12px;
+            background: #64748b; /* slate-500 */
+            border-radius: 2px;
+            opacity: 0;
+            transform-origin: bottom;
+            animation: steam 2s infinite linear;
+        }
+        .steam-line.one { animation-delay: 0s; left: 45%; }
+        .steam-line.two { animation-delay: 0.7s; left: 55%; }
+        @keyframes camera-flash {
+          0%, 90%, 100% { opacity: 0; }
+          92% { opacity: 0.7; }
+          94% { opacity: 0; }
+        }
+        .camera-flash-effect {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, #cbd5e1, transparent 70%); /* slate-300 */
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            animation: camera-flash 5s infinite;
+        }
+
+        /* --- Professional Card Styling for Light Mode --- */
+        .professional-card {
+            background-color: #ffffff; /* White card background */
+            border: 1px solid #e2e8f0; /* slate-200 */
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .professional-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -4px rgba(0, 0, 0, 0.07);
+        }

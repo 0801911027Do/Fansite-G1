@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorites - Light Theme</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Thai font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="text-slate-800 antialiased">
+
+    <!-- Animated Emoji Background -->
+    <div class="background-emojis" aria-hidden="true">
+        <span>⚽</span>
+        <span>💻</span>
+        <span>🍜</span>
+        <span>📷</span>
+        <span>⭐</span>
+        <span>🏆</span>
+        <span>💡</span>
+        <span>🎉</span>
+        <span>🔥</span>
+        <span>❤️</span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 relative z-10">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-12 animate-fade-in-down">
+            <h1 class="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 via-teal-500 to-violet-500 animated-gradient">
+                ของโปรดของฉัน
+            </h1>
+            <p class="text-lg text-slate-500 mt-2">สิ่งที่สร้างแรงบันดาลใจและความสุขในทุกๆ วัน</p>
+        </header>
+
+        <!-- Featured Section: Messi -->
+        <section class="mb-16 card animate-pop-in featured-card-wrapper">
+            <div class="professional-card messi-card flex flex-col md:flex-row items-center overflow-hidden">
+                <div class="w-full md:w-1/2 md:h-96">
+                    <img src="รูปเมทซี่.png" alt="[รูปภาพของ Lionel Messi]" class="w-full h-full object-cover">
+                </div>
+                <div class="w-full md:w-1/2 p-8 md:p-12">
+                    <div class="relative w-16 h-16 mb-4 animate-bounce-ball">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="w-full h-full text-teal-500"><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM164.6 135.4l22.6-22.6c4.7-4.7 12.3-4.7 17 0l48.4 48.4c4.7 4.7 4.7 12.3 0 17l-48.4 48.4c-4.7 4.7-12.3 4.7-17 0l-22.6-22.6c-4.7-4.7-4.7-12.3 0-17l14.1-14.1-14.1-14.1c-4.7-4.7-4.7-12.3 0-17zm150.2 150.2l22.6-22.6c4.7-4.7 12.3-4.7 17 0l48.4 48.4c4.7 4.7 4.7 12.3 0 17l-48.4 48.4c-4.7 4.7-12.3 4.7-17 0l-22.6-22.6c-4.7-4.7-4.7-12.3 0-17l14.1-14.1-14.1-14.1c-4.7-4.7-4.7-12.3 0-17zM282 163.4l-48.4-48.4c-4.7-4.7-12.3-4.7-17 0l-22.6 22.6c-4.7 4.7-4.7 12.3 0 17l14.1 14.1-14.1 14.1c-4.7 4.7-4.7 12.3 0 17l22.6 22.6c4.7 4.7 12.3 4.7 17 0l48.4-48.4c4.7-4.7 4.7-12.3 0-17zm-48.4 199l-22.6 22.6c-4.7 4.7-4.7 12.3 0 17l14.1 14.1-14.1 14.1c-4.7 4.7-4.7-12.3 0 17l22.6 22.6c4.7 4.7 12.3 4.7 17 0l48.4-48.4c4.7-4.7 4.7-12.3 0-17l-48.4-48.4c-4.7-4.7-12.3-4.7-17 0z"/></svg>
+                    </div>
+                    <h2 class="text-3xl font-bold text-teal-500 mb-2">นักฟุตบอล: ลิโอเนล เมสซี่</h2>
+                    <p class="text-slate-600 leading-relaxed">หนึ่งในนักฟุตบอลที่ยิ่งใหญ่ที่สุดตลอดกาล ด้วยพรสวรรค์ ทักษะการเลี้ยงบอล และการทำประตูที่น่าทึ่ง สร้างความสุขให้แฟนบอลทั่วโลก</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid for Other Favorite Items -->
+        <main class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Card 1: Idol -->
+            <div class="card professional-card idol-card animate-pop-in">
+                <img src="พี่ทอย.png" alt="[รูปภาพของ พี่ทอย BORNTODEV]" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="relative w-8 h-8 mr-3 animate-pulse-code">
+                             <svg class="w-full h-full text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                        <h2 class="text-xl font-bold text-emerald-500">ไอดอล: พี่ทอย</h2>
+                    </div>
+                    <p class="text-slate-600 text-sm">โปรแกรมเมอร์ที่เป็นแรงบันดาลใจในการพัฒนาทักษะให้เก่งขึ้นในทุกๆ วัน</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Food -->
+            <div class="card professional-card food-card animate-pop-in">
+                <img src="รูปเกี๋ยวเตี๋ยวเรือน้ำตก.png" alt="[รูปภาพของ ก๋วยเตี๋ยวเรือน้ำตก]" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                         <div class="relative w-8 h-8 mr-3">
+                            <svg class="w-full h-full text-violet-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div class="steam-line one"></div>
+                            <div class="steam-line two"></div>
+                         </div>
+                        <h2 class="text-xl font-bold text-violet-500">อาหาร: ก๋วยเตี๋ยวเรือ</h2>
+                    </div>
+                    <p class="text-slate-600 text-sm">รสชาติเข้มข้น จัดจ้าน หอมกลิ่นเครื่องเทศ เป็นเมนูโปรดสำหรับคนรักเส้น</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Thing -->
+            <div class="card professional-card thing-card animate-pop-in">
+                <img src="กล้อง.png" alt="[รูปภาพของ กล้องถ่ายรูป]" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="relative w-8 h-8 mr-3">
+                            <svg class="w-full h-full text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <div class="camera-flash-effect"></div>
+                        </div>
+                        <h2 class="text-xl font-bold text-cyan-500">สิ่งของ: กล้องถ่ายรูป</h2>
+                    </div>
+                    <p class="text-slate-600 text-sm">อุปกรณ์สำหรับบันทึกความทรงจำและมุมมองที่สวยงามผ่านภาพถ่าย</p>
+                </div>
+            </div>
+
+        </main>
+        
+        <!-- Footer -->
+        <footer class="text-center mt-16 py-4 animate-fade-in-down" style="animation-delay: 0.8s;">
+            <p class="text-slate-500">สร้างสรรค์ด้วยความชอบ</p>
+        </footer>
+        
+    </div>
+
+</body>
+</html>
+
